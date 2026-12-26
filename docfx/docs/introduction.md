@@ -10,7 +10,8 @@ See the [Examples Tests](test/libanvl.Opt.Test/Examples.cs) for more on how to u
 
 ## Requirements
 
-[.NET 8](https://dotnet.microsoft.com/download/dotnet/8.0)
+Building and testing requires the [.NET 10 LTS SDK](https://dotnet.microsoft.com/download/dotnet/10.0).
+The NuGet package targets .NET 10 and .NET Standard 2.0.
 
 ## Releases
 
